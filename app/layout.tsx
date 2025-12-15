@@ -14,7 +14,7 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Academy FEA | Diplomatura en Gestión Deportiva",
+  title: "Academy EA | Diplomatura en Gestión Deportiva",
   description: "Plataforma educativa de la Fundación Evolución Antoniana.",
 };
 
@@ -25,13 +25,13 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="es">
-      {/* 1. Script optimizado de GTM (Va en el head automáticamente) */}
+      {/* 1. Script optimizado de GTM */}
       <GoogleTagManager gtmId="GTM-P248JFTK" />
       
       <body
         className={`${geistSans.variable} ${geistMono.variable} antialiased`}
       >
-        {/* 2. Etiqueta NoScript (Requisito de Google para navegadores sin JS) */}
+        {/* 2. Etiqueta NoScript */}
         <noscript>
           <iframe 
             src="https://www.googletagmanager.com/ns.html?id=GTM-P248JFTK"
